@@ -223,5 +223,15 @@ section { padding: clamp(4rem, 9vw, 7.5rem) 0; }
 /* Ajustes finos */
 .grade > *, .servico > *, .final .grade > * { min-width: 0; }
 .heroi h1 { max-width: 17ch; font-size: clamp(2.1rem, 1.4rem + 3.2vw, 3.6rem); }
-@media (min-width: 62rem) { .marca .assinatura { white-space: nowrap; max-width: none; } }
+
 .contatos, .rodape { overflow-wrap: anywhere; }
+
+/* Botão flutuante do WhatsApp */
+.whats-flutuante { position: fixed; right: 1rem; bottom: 1rem; z-index: 50; display: inline-flex; align-items: center; gap: .6rem; min-height: 3.5rem; min-width: 3.5rem; justify-content: center; padding: 0 1rem; border-radius: 3.5rem; background: var(--roxo-profundo); color: #fff; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 1rem; text-decoration: none; border: 2px solid #fff; box-shadow: 0 6px 18px rgba(50,20,79,.35); transition: transform .2s ease, background-color .2s ease; }
+.whats-flutuante svg { width: 1.9rem; height: 1.9rem; flex: none; }
+.whats-flutuante .whats-texto { display: none; }
+.whats-flutuante:hover { color: #fff; background: var(--roxo); transform: translateY(-2px); }
+.whats-flutuante:focus-visible { outline: 3px solid var(--roxo-profundo); outline-offset: 3px; box-shadow: 0 0 0 6px #fff; }
+@media (min-width: 48rem) { .whats-flutuante { right: 1.5rem; bottom: 1.5rem; padding: 0 1.4rem 0 1.1rem; } .whats-flutuante .whats-texto { display: inline; } }
+@media print { .whats-flutuante { display: none; } }
+@media (forced-colors: active) { .whats-flutuante { border-color: ButtonText; } }
